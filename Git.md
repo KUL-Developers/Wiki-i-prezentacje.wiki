@@ -139,9 +139,9 @@ Clone or download - ścieżka do naszego repozytorium, która pozwoli nam pobra�
 * Pull request - wysłanie zmian do repozytorium z "prośbą" o rozpatrzenie i dodanie.
 
 ### Praktyka z użyciem GUI (Sorcetree)
-*[Klient Sourcetree](https://www.sourcetreeapp.com/)
+* [Klient Sourcetree](https://www.sourcetreeapp.com/)
 
-*[Youtube w języku angielskim](https://www.youtube.com/watch?v=UD7PV8auGLg)
+* [Youtube w języku angielskim](https://www.youtube.com/watch?v=UD7PV8auGLg)
 
 * [Alternatywne programy np. na linux'a](https://git-scm.com/download/gui/linux)
 
