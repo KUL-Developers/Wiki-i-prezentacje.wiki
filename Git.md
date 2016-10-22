@@ -1,3 +1,10 @@
+## Słowem wstępu
+Wiedza przedstawiona w tym miejscu, to tylko pigułka wiedzy na start.
+
+W celu nauki teorii zachęcam Cię do przeczytania lektury na temat git'a. Praktykować trzeba systematycznie i uczyć się na błędach.
+
+Wiki pod kątem git'a będzie rozwijane cyklicznie.
+
 ## O Gicie
 Strona domowa: [git-scm](https://git-scm.com/)
 
@@ -112,27 +119,27 @@ Clone or download - ścieżka do naszego repozytorium, która pozwoli nam pobra�
 
 * Origin - serwer
 
-* Branch - gałaź na której pracujemy
+* Branch - aktualna galąź, na której pracujemy
 
 * Git flow - jak pracujemy z gałęziami -> [Cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
 
 * Checkout - przenoszenie się pomiędzy gałęziami i historią
 
-* Master - gałąź tzw. podukcyjna, gdzie znajduję sie aktualna wersja naszej aplikacji.
+* Master - gałąź tzw. produkcyjna, gdzie znajduję sie aktualna wersja naszej aplikacji.
 
 * Develop - gałąź tzw. rozwojowa, pracujemy na niej ciąglę
 
-* Feature branch - gałaź wychodząca z develop'a, kiedy pracujemy nad jakąś większa funkcjonalnościa
+* Feature branch - gałąź wychodząca z develop'a, kiedy pracujemy nad jakąś większa funkcjonalnościa
 
-* Marge - scalanie galęzi do w której aktualnie znajdujemy się
+* Marge - scalanie gałęzi do w której znajdujemy się aktualnie 
 
-* Rebase - scalenie galęzi do pionu (z usunięciem gałęzi)
+* Rebase - scalenie gałęzi do pionu (z usunięciem gałęzi)
 
 * Conflict - występuje wtedy, gdy współpracujemy nad jednym plikiem i ktoś wcześniej zmienił dane miejsce
 
-* Resolving conflict - rozwiązywanie konfliku -> narzędzie KDiff3 (pomocne GUI)
+* Resolving conflict - rozwiązywanie konfliktu -> narzędzie KDiff3 (pomocne GUI)
 
-* .gitignore - miejsce gdzie określamy, które pliki / foldery mają zostać pomijane przy przy śledzeniu i wysyłaniu zmian na serwer.
+* .gitignore - miejsce gdzie określamy, które pliki / foldery mają zostać pomijane przy śledzeniu i wysyłaniu zmian na serwer.
 
 * Fork - clone innego repozytorium
 
