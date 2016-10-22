@@ -1,5 +1,3 @@
-
-
 ## O Gicie
 Strona domowa: [git-scm](https://git-scm.com/)
 
@@ -28,8 +26,7 @@ Pliki mogą znajdować się w trzech stanach (zatwierdzony, zmodyfikowany, śled
 
 2. Oznaczamy zmodyfikowane pliki jako śledzone (dodajemy bieżący stan jako migawkę)
 
-3. Zatwierdzamy przez operację commit. Zawartość plików z przechowalni zapisana zostaję j
-ako migawka projektu w repozytorium.
+3. Zatwierdzamy przez operację commit. Zawartość plików z przechowalni zapisana zostaję jako migawka projektu w repozytorium.
 
 ### Instalacja git na różnych systemach
 [Dokumentacja](https://git-scm.com/book/pl/v1/Pierwsze-kroki-Instalacja-Git)
@@ -38,18 +35,18 @@ ako migawka projektu w repozytorium.
 W konsoli lub bash:
 
 Komendy
-'''bash
+```bash
 git config --global user.name "My name"
 git config --global user.email "my@email.com"
 git config --global color.ui true // kolorowanie składni w konsoli
-'''
-Trzy poziomy ustawień
+```
 
-'''
+Trzy poziomy ustawień
+```
 system - dla wszystkich użytkowników komputera
 global - dla obecnie zalogowanego
 local - dla konkretnego repozytorium
-'''
+```
 
 [Dokumentacja](https://git-scm.com/book/pl/v1/Pierwsze-kroki-Wst%C4%99pna-konfiguracja-Git)
 
@@ -64,17 +61,18 @@ local - dla konkretnego repozytorium
 ## Github
 * Rejestrujemy się na [Github](https://github.com/)
 * Tworzymy swoje repozytorium
-'''
+
+```
 Repository name - nazwa, pod jaką będzie nasze repozytorium kodu
 Description - opis, który zobaczą osoby, które odwiedzą repozytorium (opcjonalnie)
 Type - Public/Private (dużo zalet ma publiczne repozytorium, darmowe narzędzia, pomoc zainteresowanych osób, współdzielenie się wiedzą.
 Initialize this repository with a README - pozwala zainicjalizować repozytorium, aby było gotowe do pracy po ściągnięciu na komputer.
 .gitignore - jeżeli pracujemy z wykorzystaniem środowisk, które tworzą tymczasowe pliki, to należy wykluczyć je ze śledzenia, ponieważ w przeciwnym wypadku wylądują na serwerze.
 License - typ licencji (polecam poczytać o MIT)
-'''
+```
 
 ### Krótko o centrum repozytorium
-'''
+```
 Watchers - osoby, które śledzą i otrzymują notyfikację o zmianie w repozytorium
 Stars - odpowiednik lajków
 Fork - osoby, które sklonowały repozytorium i rozwijają je w ramach swojego repozytorium
@@ -86,10 +84,10 @@ Wiki - możemy opisywać nasze repozytorium w postaci wiki al'a Wikipedia
 Pulse - statystyki aktualne z bieżącego okresu
 Graphs - statystyki ogólne
 Settings - ustawienia naszego repozytorium
-'''
+```
 
 ### Zakładka code
-'''
+```
 Description - opis repozytorium
 Commit - ilość migawek z historią kto i kiedy zatwierdził i wrzucił zmiany
 Branch - gałąź, praca na wielu wersjach repozytorium
@@ -103,7 +101,7 @@ Create new file - dodanie nowego pliku z poziomu github
 Upload files j.w.
 Find file - wyszukiwanie pliku, który nas interesuje z tego repozytorium
 Clone or download - ścieżka do naszego repozytorium, która pozwoli nam pobrać na dysk lokalny aktualną wersję.
-'''
+```
 
 ## Źródła
 [git-scm](https://git-scm.com/book/pl/v1/Pierwsze-kroki-Podstawy-Git)
