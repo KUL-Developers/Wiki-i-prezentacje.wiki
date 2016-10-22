@@ -103,6 +103,48 @@ Find file - wyszukiwanie pliku, który nas interesuje z tego repozytorium
 Clone or download - ścieżka do naszego repozytorium, która pozwoli nam pobrać na dysk lokalny aktualną wersję.
 ```
 
+### Pojęcia
+* Commit - zatwierdzanie zmian
+
+* Pull - pobieranie zmian z serwera
+
+* Push - wysłanie zmian na serwer
+
+* Origin - serwer
+
+* Branch - gałaź na której pracujemy
+
+* Git flow - jak pracujemy z gałęziami -> [Cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
+
+* Checkout - przenoszenie się pomiędzy gałęziami i historią
+
+* Master - gałąź tzw. podukcyjna, gdzie znajduję sie aktualna wersja naszej aplikacji.
+
+* Develop - gałąź tzw. rozwojowa, pracujemy na niej ciąglę
+
+* Feature branch - gałaź wychodząca z develop'a, kiedy pracujemy nad jakąś większa funkcjonalnościa
+
+* Marge - scalanie galęzi do w której aktualnie znajdujemy się
+
+* Rebase - scalenie galęzi do pionu (z usunięciem gałęzi)
+
+* Conflict - występuje wtedy, gdy współpracujemy nad jednym plikiem i ktoś wcześniej zmienił dane miejsce
+
+* Resolving conflict - rozwiązywanie konfliku -> narzędzie KDiff3 (pomocne GUI)
+
+* .gitignore - miejsce gdzie określamy, które pliki / foldery mają zostać pomijane przy przy śledzeniu i wysyłaniu zmian na serwer.
+
+* Fork - clone innego repozytorium
+
+* Pull request - wysłanie zmian do repozytorium z "prośbą" o rozpatrzenie i dodanie.
+
+### Praktyka z użyciem GUI (Sorcetree)
+*[Klient Sourcetree](https://www.sourcetreeapp.com/)
+
+*[Youtube w języku angielskim](https://www.youtube.com/watch?v=UD7PV8auGLg)
+
+* [Alternatywne programy np. na linux'a](https://git-scm.com/download/gui/linux)
+
 ## Źródła
 [git-scm](https://git-scm.com/book/pl/v1/Pierwsze-kroki-Podstawy-Git)
 
